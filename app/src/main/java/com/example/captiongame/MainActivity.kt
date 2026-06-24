@@ -18,6 +18,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.captiongame.ui.theme.CaptionGameTheme
 import kotlin.random.Random
 
+//dev
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
